@@ -15,12 +15,8 @@ class LoginPage extends StatefulWidget {
 }
 
 class _LoginPageState extends State<LoginPage> {
-  TextEditingController controllerEmail = TextEditingController(
-    text: 'test1@gmail.com',
-  );
-  TextEditingController controllerPassword = TextEditingController(
-    text: '123456',
-  );
+  TextEditingController controllerEmail = TextEditingController();
+  TextEditingController controllerPassword = TextEditingController();
 
   String errorMessage = '';
 

@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 
 class KConstants {
   static const String appThemeKey = 'appThemeKey';
+
+  // Unsplash API Configuration
+  static const String unsplashAccessKey = 'YMBHRX_VT51ZGRF-lGAMG-kpnV7rg2VhSlxC_YrjlMc';
+  static const String unsplashBaseUrl = 'https://api.unsplash.com';
 }
 
 class KTextStyle {
@@ -21,7 +25,6 @@ class KTextStyle {
     fontSize: 16.0,
   );
   static const TextStyle authTitleStyle = TextStyle(
-    color: Colors.white,
     fontSize: 36.0,
     fontWeight: FontWeight.bold,
   );

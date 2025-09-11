@@ -12,7 +12,9 @@ class NavbarWidget extends StatelessWidget {
         return NavigationBar(
           destinations: [
             NavigationDestination(icon: Icon(Icons.home), label: 'Home'),
+            NavigationDestination(icon: Icon(Icons.list), label: 'Post'),
             NavigationDestination(icon: Icon(Icons.person), label: 'Person'),
+            NavigationDestination(icon: Icon(Icons.grid_view), label: 'Grid'),
           ],
           onDestinationSelected: (value) {
             selectedPageNotifier.value = value;
